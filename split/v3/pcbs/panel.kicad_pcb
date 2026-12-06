@@ -449,6 +449,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -531,6 +532,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -768,6 +770,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -1780,6 +1783,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2792,6 +2796,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3649,6 +3654,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -5313,7 +5319,7 @@
 		(at 347.49 84.91)
 		(descr "JST PH series connector, B2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
-		(property "Reference" "Battery"
+		(property "Reference" "J1"
 			(at 1 -2.9 0)
 			(layer "F.SilkS")
 			(uuid "49033a5f-9027-4484-9157-12b516f82f7b")
@@ -7886,6 +7892,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -7968,6 +7975,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -9633,7 +9641,7 @@
 		(at 57.885 84.82 180)
 		(descr "JST PH series connector, B2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
 		(tags "connector JST PH vertical")
-		(property "Reference" "Battery"
+		(property "Reference" "J2"
 			(at 1 -2.9 0)
 			(layer "F.SilkS")
 			(uuid "0b639ba4-52b9-4334-ba48-99139455a686")
@@ -10811,6 +10819,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -11977,6 +11986,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5.98 5.86)
@@ -12663,6 +12673,7 @@
 				)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -15192,7 +15203,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -15331,7 +15342,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -16304,7 +16315,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -17138,7 +17149,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -17277,7 +17288,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -17694,7 +17705,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -17833,7 +17844,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -18528,7 +18539,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -18667,7 +18678,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -18806,7 +18817,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -19084,7 +19095,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -19362,7 +19373,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -19501,7 +19512,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -19779,7 +19790,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -20196,7 +20207,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -20335,7 +20346,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -20474,7 +20485,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -20613,7 +20624,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -20891,7 +20902,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -21586,7 +21597,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -21725,7 +21736,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -21864,7 +21875,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22142,7 +22153,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22281,7 +22292,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22420,7 +22431,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22559,7 +22570,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22698,7 +22709,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22837,7 +22848,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -22976,7 +22987,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -23254,7 +23265,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -23393,7 +23404,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -23949,7 +23960,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -24088,7 +24099,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -24227,7 +24238,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -24366,7 +24377,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -24922,7 +24933,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -25339,7 +25350,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -25617,7 +25628,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -25756,7 +25767,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -25895,7 +25906,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -26034,7 +26045,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -26173,7 +26184,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -26312,7 +26323,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -26451,7 +26462,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -26868,7 +26879,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -27007,7 +27018,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -27146,7 +27157,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -27424,7 +27435,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -27563,7 +27574,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -27702,7 +27713,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -28258,7 +28269,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -28675,7 +28686,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -29092,7 +29103,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -29231,7 +29242,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -29370,7 +29381,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -30343,7 +30354,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -30899,7 +30910,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -31038,7 +31049,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -31455,7 +31466,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -32845,7 +32856,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -32984,7 +32995,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -33262,7 +33273,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -33540,7 +33551,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -33679,7 +33690,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -33957,7 +33968,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -34374,7 +34385,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -34513,7 +34524,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -34652,7 +34663,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -34930,7 +34941,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -35069,7 +35080,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -35208,7 +35219,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -35347,7 +35358,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -35764,7 +35775,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -35903,7 +35914,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -36042,7 +36053,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -36459,7 +36470,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -36598,7 +36609,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -36737,7 +36748,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "1N4148W"
 			(at 0 0 0)
 			(layer "B.SilkS")
 			(hide yes)
@@ -42706,13 +42717,13 @@
 	(embedded_fonts no)
 	(footprint "MouseBites"
 		(layer "F.Cu")
-		(uuid "2231be21-876d-44b4-a0cf-eb060103d7a7")
+		(uuid "68286e01-1dc0-4cfe-aa24-f0cfdcc74260")
 		(at 223.6 115.315221)
 		(property "Reference" "MB1"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1eb8d4a1-02a3-4bc6-9d0d-106441741526")
+			(uuid "7b2183e8-a16b-4e37-8ac0-9b1be07788f7")
 			(effects
 				(font
 					(size 1 1)
@@ -42724,7 +42735,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0842fb66-a85e-4a2e-a409-a50dad8a8bf3")
+			(uuid "457bc275-75f0-4425-8c9b-f29d5b44abd4")
 			(effects
 				(font
 					(size 1 1)
@@ -42738,945 +42749,945 @@
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "71e7a6a2-d831-49fb-80b2-4ae067f6063b")
+			(uuid "fb535c35-fc12-4b10-95fa-feec18db350a")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -52.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "f20c63ea-3438-44b1-bbfa-4d1c5f1456be")
+			(uuid "bb8dddc5-f5b7-452a-aeb2-0064b9eb2c83")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -52)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "6e438a33-9ed7-431f-9af9-0713e4ca3719")
+			(uuid "2cad2047-baf1-4bda-8199-e45ce78cfe4c")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -51.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "ec583544-cdeb-4b32-bbd9-1fc0e3b4b589")
+			(uuid "e1a8c5c8-18fe-4a9e-9839-63e9f137a874")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -50.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "aabcef5f-4413-421d-ae9d-d2365f6f5728")
+			(uuid "458cfc70-fd19-495d-b63c-77d93fc48109")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -49.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "0b77f118-92ab-41ff-a9df-1c66d3315458")
+			(uuid "953e09c6-c846-4dd9-b198-b6f54b52c7bc")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -48.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "c31246d2-16e0-4ecd-8ac0-e8d16002e06e")
+			(uuid "691eb307-d028-4ec8-9424-17cab769b8a9")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -48)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "c65ae916-e005-43de-9476-7f457cd6a84b")
+			(uuid "6da670db-9569-4415-baa3-4e5e6723ead1")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -47.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "2c1e5ee0-1038-428f-a99b-0d01d0469c54")
+			(uuid "6d1edb43-6f40-4ce8-a3d2-e7cbea6f5a73")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -46.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "847e2723-6d18-41a9-b851-34d87757e1c1")
+			(uuid "7d2f5b2e-d945-4d74-a4f1-f8cb6c3cb909")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -45.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "affd827f-60d5-41c0-82d3-0803d16b3451")
+			(uuid "a3e4233a-2c2a-4f93-ad47-b88cb5faa0ca")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -44.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "ef4e63bb-fc28-46c2-8362-e6fe4f2eef1d")
+			(uuid "edd3b674-6f18-4c00-9994-6006bb73c65a")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -44)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "b0bb8eeb-964f-4a38-b0ad-4777309b3461")
+			(uuid "a58a880b-e8aa-473d-b9f0-f2a350114507")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -43.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "2bec4518-e551-45af-9cb4-81de8b17d236")
+			(uuid "0245c74b-c23e-4d5e-ad2d-b4695a28e632")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -42.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "cfb06c1e-e09c-45be-a4dc-6a34609c87a2")
+			(uuid "515761b3-442e-4c7f-95dd-ee4fa4e5b632")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -41.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "a7cba75a-ad86-4549-a703-14fcd326749b")
+			(uuid "c0d55e98-ae24-402e-8be2-0227eea00181")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -40.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "84216919-06ce-4916-885a-21163d923086")
+			(uuid "35f108f9-a6aa-4fc8-9c77-4e36545888e0")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -40)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "374c5646-844d-44d7-a936-248855d875c0")
+			(uuid "92305d14-1e19-451e-8579-f2c90f55ee10")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -39.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "6ba8d3d5-4f91-4ed0-acd0-aa988b614853")
+			(uuid "6a8da0a4-3064-4ac2-8c97-9dc8c6b7a348")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -38.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "bedee730-b899-482e-9957-8260dad95b46")
+			(uuid "41a0216b-438d-45a9-b0e4-98635e0708ae")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -37.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "2826679e-7782-4e15-aee1-e9b7ba7ceb46")
+			(uuid "86cb378c-bb97-4a56-8b35-672b81347923")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -36.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "a3e92d31-8836-4893-8100-d5690bf5e7a4")
+			(uuid "8e9a4f37-a874-4684-913d-3012f330eca9")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -36)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "7fed525c-0ea3-44c9-ad18-66488fa3a0ed")
+			(uuid "cab5b736-ab78-45b9-b7f7-683b78678800")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -35.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "8dd64ad8-6b80-43c5-b5b1-8cc21c068ed4")
+			(uuid "3881738e-a2ba-4260-a78d-d03223ddddea")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -34.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "f75331c0-579c-4d27-8fe1-3189f6247e43")
+			(uuid "286bb522-32d8-426c-8e6e-c3dcd1d57fb4")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -33.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "249d1b2e-bb57-4de0-86dc-6da19e71b60d")
+			(uuid "5852bde7-fa31-48a7-8178-922378428609")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -32.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "b02d86a6-4cb6-4662-8252-93bbefa9203a")
+			(uuid "20e44a0e-c149-4589-85dd-34afa4c4ad52")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -32)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "7b8a105b-f1ad-4818-a0f7-9d40ed46d713")
+			(uuid "680f0874-7fd9-4e50-89e4-b4a090c0179f")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -31.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "6173bb37-f0fa-456d-91bd-3aa75277ca3c")
+			(uuid "cbb407d2-960b-4232-afb7-f0b5abfd26fb")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -30.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "769455f1-20fb-4e97-957d-53b3ad170a9d")
+			(uuid "098d0669-80f3-42e9-8c0c-c287c44fbd7f")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -29.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "c4a4ea94-a387-4ed7-bbab-a32b2ac3f794")
+			(uuid "e94b9aad-fb82-417c-9dfd-c9e8bc96d921")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -28.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "88b1337d-3fae-48cc-bb78-ad3a89c8dac3")
+			(uuid "b837635b-2aad-4c10-83d1-d5777a80461f")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -28)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "d5add91e-1b3f-4859-ba9d-b3c7582afec4")
+			(uuid "6edcd696-ef07-41cb-be1f-88bcf94992c5")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -27.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "031cb819-995d-49b3-a551-1e727eea2ac5")
+			(uuid "f359c764-84c0-4bd9-9541-db4f626755e1")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -26.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "9423ae0b-9949-4fdb-a713-11d7bfa329bb")
+			(uuid "ca72f608-1eb8-43b4-a534-b99c285e1219")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -25.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "ca11589f-1af8-4035-9e54-103523859e14")
+			(uuid "b712abab-091f-438e-ae6f-1d8a968dae2f")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -24.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "e3b34478-8d09-4852-807b-bf3aa3bd47f2")
+			(uuid "fdb82fce-5c0f-49a5-a92d-85565f5cce2c")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -24)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "77994415-c3ca-434d-bd0f-69c1ee6a0d2e")
+			(uuid "98e2f120-1d81-460a-bf69-44caae605c15")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -23.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "f75b5d52-54d8-4a08-854b-ac961be99c2f")
+			(uuid "2d9928ca-cdcb-41fa-b421-3cc237351c6d")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -22.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "3ac58ed1-ea93-4a70-ba65-3c40512574ad")
+			(uuid "a0caec29-c767-4303-8337-ce45707678e6")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -21.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "0fa4eaa4-54a4-4835-8ba0-8eb44aa10e6c")
+			(uuid "27be3c4d-3534-40b9-a0b9-4663f0d005ed")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -20.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "5bcc74e1-f0b3-4f80-9ad5-ca9edf32e8cf")
+			(uuid "9242d768-6cec-43a1-9cef-06db8f8e4394")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -20)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "3a92002d-853c-45a7-aab6-18221e101122")
+			(uuid "ea60bc15-0794-4075-aca6-22c6bf27720f")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -19.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "5e38d28e-a9dc-4214-a4cb-58592633314d")
+			(uuid "de6dbf7a-6a0f-4fdd-865c-dedfc0983a75")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -18.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "4a14c071-9494-4735-801a-9e2424a5174d")
+			(uuid "7b3c5b1d-fd0e-49b5-8fd7-597e37072f79")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -17.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "5cc54726-1272-4da9-803b-1f9ddbea397f")
+			(uuid "c7b7f775-dd94-4e77-b08c-54069d1e0ccd")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -16.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "b42c8845-af1e-4ebd-a7df-95fada0efec1")
+			(uuid "8b3bc379-a2a0-4f1a-946d-8998b9c46e2c")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -16)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "60c67d92-68a8-4a2a-a02e-8c0a2e178d30")
+			(uuid "d0a3dcc7-de9f-4920-b569-c2fca247b5b5")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -15.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "6c88818c-e22e-4dbf-9bd5-a49da3760ec6")
+			(uuid "9f4f8b53-3bc3-405b-895c-f7b9b499ce6f")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -14.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "342fb00c-772b-4e37-a5ab-32da41f7d61c")
+			(uuid "eab2c929-3e2f-40fa-b433-aba086acdfcb")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -13.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "0faa78fd-528f-49c4-9f77-a5363413a8d5")
+			(uuid "974bf7b3-bf1a-40a9-822b-11b6140c8e55")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -12.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "87dd3e66-8f27-4f99-baf6-98888d240e68")
+			(uuid "71033e56-dea0-4fa9-ab19-dd0d41a29dd8")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -12)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "bfb963e6-b13e-45d4-a1ac-13cb5d29df73")
+			(uuid "e93039df-5de9-457b-8066-7e6182e4beb9")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -11.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "071f3108-af54-4c69-94f6-03ca5da9baf6")
+			(uuid "23d4142c-0354-42e5-97f9-7767a69f2bee")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -10.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "4ec8dbb0-779f-436e-a41b-563d0b9e30d6")
+			(uuid "1cacdde4-0e29-460f-a4c5-0ec760fbdd50")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -9.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "9f1cbbaf-39c6-42e4-a237-e8d607e9d74a")
+			(uuid "5742b293-1314-47d6-9037-e1b08898b646")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -8.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "3c198d7c-b8f4-446b-bb90-f3d00a371e17")
+			(uuid "0171aa41-bdb2-4578-a4ef-761ebeb10966")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "e36ddecc-8902-4a36-90ba-767ee35e275f")
+			(uuid "fa463387-b340-4ce6-8f1e-69c1ea0e1415")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -7.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "8bbf5091-b8c3-4696-af32-233ed67ce3b3")
+			(uuid "409abb1f-fa16-41aa-b055-ed96722343c0")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -6.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "a785ea8d-8c21-466c-b961-bef87358e7c1")
+			(uuid "a5951e4d-631e-4f41-87cf-933a07af1bc3")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -5.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "8a1ba95c-e63d-464b-a32d-a2e0f7b39dc2")
+			(uuid "186605c2-b718-4d07-b205-c5f2ad60717c")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -4.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "178152e9-57b0-461c-97e3-4809c5326f4d")
+			(uuid "d33dea7f-4ea2-468b-a167-58b50d042e6e")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "03111870-27da-4fa1-9514-71d1aee9c813")
+			(uuid "e9519563-7b62-431e-9ea3-be8c9e019261")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -3.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "ef493ad6-ccb5-4089-aaf3-6f05e6d8d109")
+			(uuid "c9e418ae-e888-4039-bac1-a383b031f7e4")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -2.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "5cd19d52-5e2e-4c09-8b65-99b0925bada8")
+			(uuid "9f9aa51d-bf22-4406-8e1c-5734473a42d2")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -1.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "bf3d0751-f952-417d-9a54-e3ef3dda9464")
+			(uuid "02cd7bb8-b1aa-4df0-9bd6-ac5407a12d31")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 -0.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "4e9b7be6-e3cf-44d1-9387-799e8e375211")
+			(uuid "faceece0-1db0-4051-971e-8fadc5bf86ba")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 0)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "100ac304-672d-48ee-9e2d-c3f98a0e7d25")
+			(uuid "81ff9952-7f07-4f97-b3cf-876963f869c9")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 0.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "3de5c17b-66c1-4094-a359-2097ce399811")
+			(uuid "d9fce052-66dc-4c87-8ef8-66bfea1b0288")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 1.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "e4c5977a-07ca-40dc-9996-0aa7a48514c7")
+			(uuid "f5ea30c1-b379-497f-b2f2-f850397758a0")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 2.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "fc3cb425-cee9-4cba-9155-c64fbfa546c4")
+			(uuid "cb469c86-af3d-4137-b9c9-b64d1c6b2d03")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 3.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "1fb801c9-ec97-4408-9ed6-ca4b84316188")
+			(uuid "50f54d4f-c6c8-4098-b75c-c22137180b13")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "64815fcc-755b-4a0a-a3b1-330d89d19f47")
+			(uuid "89685d16-84fb-40cd-9ce0-3a26cee304e5")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 4.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "468ab7fb-86b4-46ae-a064-47051973e70a")
+			(uuid "f61ec7e7-0a31-4948-a738-1fb79987dabb")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 5.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "b19770f0-65d6-4d92-918e-36b394112b97")
+			(uuid "87232c3f-1137-484f-9ff4-50dcc8093dff")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 6.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "8acd69f9-e687-457e-a2b2-ed74b3155299")
+			(uuid "d028d910-b236-46a6-9eed-1d7fef3878e9")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 7.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "a3293b2d-8fc4-4cc7-8df3-1691c4de0457")
+			(uuid "31318100-7bcf-46bf-af0e-190d40165339")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "2ca143f9-fd24-4e00-b4c1-a3ff4dbfef63")
+			(uuid "2c635cc4-8aee-46cd-964e-8ff8af910598")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 8.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "15e34889-7d69-43bd-a471-66e7a919b075")
+			(uuid "6eb38080-4bed-431c-a3b3-7a9d1a48fdd5")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 9.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "bbd58d36-52fb-4733-91a2-f607fa6167ca")
+			(uuid "efc87664-7420-459a-b3a1-fa856fb5cd24")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 10.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "5dfda5e4-b3c9-4171-b2bc-7da5a27561f1")
+			(uuid "ad24699c-c7d6-4cc5-b277-0004624b55e3")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 11.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "d1de4ed7-8ede-47ec-9968-f8b9c715673c")
+			(uuid "ff2d8c97-993d-4c4b-b5df-cf6f3b0287cb")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 12)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "ead61e1c-f2f5-4649-9c43-80e40aadceaa")
+			(uuid "fce59395-2c67-45bc-94f1-2f23add91378")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 12.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "4e254b8c-0204-4ab9-9526-bd7ff3e5f3d2")
+			(uuid "321fa6fa-c18d-41a6-ab64-5cb81cb71b51")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 13.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "ded5ae35-46f0-4c8d-bdc8-4817884179ee")
+			(uuid "6f052bb8-75f3-44a5-be69-ef7794cc3c9b")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 14.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "e9f45f33-9b80-4a92-9ccd-03db636fdbae")
+			(uuid "02948ec7-e8a8-4683-a358-81d3bee6b86f")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 15.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "96735b77-7654-4d5e-a392-9a55a1f0709e")
+			(uuid "46345ffb-7aeb-415c-8892-2e04517ee7be")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 16)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "808fe8c9-0acc-4440-bbdd-13123042f487")
+			(uuid "552d431f-8872-431a-8bc3-cebf5c6f30ca")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 16.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "9b2f3d51-fc36-4c6c-af81-92765353380b")
+			(uuid "210e6499-2d6d-4659-88bd-2da42cdb2844")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 17.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "d35eae27-7959-44a0-91fb-b6120d2bda1f")
+			(uuid "db6a2127-3a39-4ddf-8663-47f19308ab4c")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 18.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "5ce2e2fb-3d36-4330-a0c2-d38cc2c9ffa8")
+			(uuid "49c02e3d-4de3-4edf-9f51-75ddb0bdc32a")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 19.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "76a008ed-36fd-4123-8c6e-23481ec66e22")
+			(uuid "84aa37e0-1ec8-4323-a5bd-10cfe67da74d")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 20)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "000a55cf-5053-43d8-9638-72fcfb712fbc")
+			(uuid "9f933f9a-ee19-4158-a4cf-22adeacdfd95")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 20.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "24e2c140-1696-4cce-bcd4-61e4f2557183")
+			(uuid "625305ee-f621-4efd-b8b0-d1e116249c52")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 21.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "838a58fb-a915-4819-b91d-7c1ad26a8514")
+			(uuid "a7a64abc-3e25-4525-80cc-72fa81fd94a8")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 22.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "bcf68882-9de2-4930-8d65-2e2064570b70")
+			(uuid "21ac1d58-f575-4fb7-9d6a-50b5619ed568")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 23.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "fc5e4355-42bc-4499-80b4-5b59568c3744")
+			(uuid "0332fd23-d3ec-4606-b80f-36bd2cb4cd72")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 24)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "705a34c4-d857-428b-b249-a8c4d6f86d73")
+			(uuid "8d96fb47-2ca8-41cb-baa4-95cab0fdadfe")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 24.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "f5f11f45-8bfe-499e-8c24-efe9d2ed7231")
+			(uuid "8139136c-3b1a-40e2-b186-9c4cf8e48bda")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 25.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "c22bbb7e-5de6-4ada-8cfc-bf059cfa330f")
+			(uuid "80213c2d-2ca9-40e7-b9f2-b2a316395493")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 26.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "db4a2b05-02ed-4656-a4b2-bac7645c1cc5")
+			(uuid "dc209082-118c-49b6-a11b-445215f8c5a4")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 27.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "1627a1cc-4e2b-40d6-9a98-9d1c553825da")
+			(uuid "39a8e60c-57c5-4f04-8eae-fcf39e19cae9")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 28)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "f06be74a-b40d-4220-b67a-a9e13a9ceab1")
+			(uuid "769f3556-da35-441d-90ea-ea15f84048ed")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 28.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "895aff89-7ea7-4116-98af-86b47db06436")
+			(uuid "f6defc27-7bae-498f-8431-9d75f3a0bca3")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 29.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "e4566978-755b-4f7f-b743-4ee5aa25769c")
+			(uuid "d54bbecd-29a1-4b3b-a6ff-0576460f8ef7")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 30.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "a978f306-2752-49f9-944d-28f3a8774479")
+			(uuid "bbe9c558-ee02-41cc-b174-190dc7ca5bc9")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 31.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "28618618-6465-4a64-a058-2104728d87ce")
+			(uuid "5b77863b-3232-4481-9144-b8b093a63519")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 32)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "67f5f287-0c02-46af-88c8-f4d98199dd7d")
+			(uuid "0a06f251-db97-4b39-b23d-71c9fad8a4a5")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 32.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "b9cf1ff0-7808-4153-960c-836b944f4301")
+			(uuid "6f4eacbc-6b12-4c49-a7d6-287922170665")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 33.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "d8d39b9e-223e-4ca8-bbaa-3dae4823418b")
+			(uuid "b4a5fbb0-1061-478f-9a66-9348c436907e")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 34.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "bbd381a2-5187-4c8c-ad49-87dabd9cf0c4")
+			(uuid "5a26ef5a-d4e9-428f-aab0-e809e714a43e")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 35.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "56753527-d797-45ac-a2b0-55375110690a")
+			(uuid "58c3d446-4ea2-4ccd-9b18-4d17c5a9f891")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 36)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "d14d7ec0-8c88-4369-8295-8299ab84298a")
+			(uuid "08bd9f06-b556-44d9-b8d0-cccdb6558cf8")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 36.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "dc918661-bed1-49d7-813b-4125a72ce3f8")
+			(uuid "6ca5d08a-b464-4002-aa15-08b9b7e0fa14")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 37.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "bedb3818-3901-4d50-b616-61395ca011cb")
+			(uuid "98fe70e7-3b4c-4203-8b44-7cfd4894fac9")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 38.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "a744a98e-562b-4669-902a-ed2b9c62de58")
+			(uuid "49c10f83-87dd-4a43-a0e4-28d2c1c30460")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 39.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "7386fd8c-7e12-41ad-9345-a59359b4ad30")
+			(uuid "d121e0f5-1151-402a-a8a5-fb58905d17e3")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 40)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "12879f6b-3eb1-41c2-97f5-c8a9c8ae00a0")
+			(uuid "2ee164e2-e4fc-4f84-9495-39033b7bde10")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 40.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "531e2843-bc32-40f5-a90b-54451c85e181")
+			(uuid "ef683b04-4496-4992-a138-504a4f8aa0e1")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 41.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "f5408287-d11e-4031-bc8e-dbebbf5919a6")
+			(uuid "3bb1a99e-6310-4bee-b9bb-b9b65addec05")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 42.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "88c2c3e7-9c3f-4f61-8440-71a743af2e5e")
+			(uuid "d9fca5cd-3ef8-4722-9208-f0e37685a609")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 43.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "47e47dfc-23ce-40ad-af84-c957f602031d")
+			(uuid "753b1ca4-6b0c-44da-bb21-bd422d680032")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 44)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "bfe595f2-a6c8-4251-ba06-2e253a502f0d")
+			(uuid "28164bb7-9bee-4e04-a47d-ff6a068cdf98")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 44.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "cafd502c-af79-4b3f-bbf2-6724f2ba967b")
+			(uuid "05bd0ba0-895b-4977-afc5-665cc7c35514")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 45.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "0bc40716-ac07-45ec-af90-36daf989ae58")
+			(uuid "9e493b25-9fbd-4231-bd29-08c464872b3d")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 46.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "a920761e-5a49-44c4-b022-f03befd1ddc4")
+			(uuid "88a50882-1753-464d-8309-2281d05657c1")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 47.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "96390c27-36e2-4088-9560-e852111ba316")
+			(uuid "f81d8886-1c1f-41aa-b8ca-5b67ecdde051")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 48)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "c80f971c-fc37-4643-8eaf-ae67535e8d33")
+			(uuid "b592967f-a79e-4dd1-ba4e-ab46f443dbed")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 48.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "109ee093-2e04-48e8-b506-14e6e1aa0ce7")
+			(uuid "b23f621c-a49b-4e47-aad4-0b000b1cb9a7")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 49.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "067e8069-93be-4508-9460-b09ae67a1dcc")
+			(uuid "66291fc9-d7c5-413a-9434-cafa0dfc6357")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 50.4)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "c7e67902-7a6a-4ab4-80e1-3b0beba3c862")
+			(uuid "e8f4b984-3c45-402d-9723-a3cdf79a445e")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 51.2)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "9970f86c-e102-48cc-8095-eeff7abdb1d5")
+			(uuid "ef0c8b9a-8dc9-4714-bca9-7ed5622a436a")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 52)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "0e102657-f945-495e-9b09-263e3b39feef")
+			(uuid "2db87bf8-5006-446e-8b7a-7f2afe68fd4a")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 52.8)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "84131c11-6f5c-4e26-af76-caf318dec716")
+			(uuid "4861f075-6ab6-499f-b7b5-dea8435dfb7a")
 		)
 		(pad "" np_thru_hole circle
 			(at 0 53.6)
 			(size 0.5 0.5)
 			(drill 0.5)
 			(layers "*.Cu" "*.Mask")
-			(uuid "d363cb23-cba9-4ca7-8164-d98fcc593840")
+			(uuid "e63e281a-6172-49d9-b8a9-4c8ed34759fa")
 		)
 	)
 )

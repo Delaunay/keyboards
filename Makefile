@@ -25,3 +25,7 @@ mirror-v3:
 panel-v3:
 	uv run --no-project --with-requirements requirements.txt python tools/panelize.py split/v3/pcbs/keyboard.kicad_pcb -o split/v3/pcbs/panel.kicad_pcb
 	uv run --no-project --with-requirements requirements.txt python tools/check_pcb.py split/v3/pcbs/panel.kicad_pcb
+
+# Keymap picture: switch positions from the routed board, labels from keymap.json.
+keymap-v3:
+	uv run --no-project --with-requirements requirements.txt python tools/keymap_svg.py split/v3/pcbs/keyboard.kicad_pcb split/v3/keymap.json -o split/v3/keymap.svg
