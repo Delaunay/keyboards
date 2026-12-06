@@ -15,6 +15,8 @@ What it does, on a board holding both halves as two closed Edge.Cuts outlines:
      mirrored left-half vertex is moved onto it. The left half is the reference.
   4. Outer edges: the outermost, near-vertical edge of each half is made exactly
      vertical, at its outermost x (it only moves outward), so the two are parallel.
+     Both are then given the same span (top and bottom), the shorter one growing to
+     match, so they line up when the halves are panelized (--no-match-outer to skip).
   5. Footprints that come in mirrored pairs (M3 holes, the MCU): each right one
      within --tol of a mirrored left one is paired. The right one moves onto the
      mirror of the left one; if that would hit copper, the left one moves onto the
@@ -41,6 +43,7 @@ ap.add_argument('--switch', default='PG1350', help='switch footprint name used t
 ap.add_argument('--hole', default='M3', help='mounting hole footprint name')
 ap.add_argument('--mcu', default='nice_nano', help='substring of the MCU footprint name')
 ap.add_argument('--clear', type=float, default=0.2, help='copper clearance (mm) a moved MCU must keep')
+ap.add_argument('--no-match-outer', dest='match_outer', action='store_false', help='leave the two outer edges at their own lengths')
 ap.add_argument('--fanout', type=float, nargs='+', default=[0, 1, 2, 3, 5], help='fan-out reaches (mm) to try, smallest first: track ends this close to a moved MCU\'s pins move with it')
 ap.add_argument('--hole-clear', type=float, default=0.25, help='hole to copper clearance (mm)')
 args = ap.parse_args()
@@ -133,6 +136,7 @@ def outer_edge(side_v, pick):
         if best is None or pick(x, best[0]): best = (x, a, b)
     return best
 
+outer = {}
 for name, side_v, pick, extreme in (('left', left_v, lambda x, y: x < y, min), ('right', right_v, lambda x, y: x > y, max)):
     e = outer_edge(side_v, pick)
     if not e: sys.exit(f'no near-vertical outer edge on the {name} half')
@@ -141,6 +145,15 @@ for name, side_v, pick, extreme in (('left', left_v, lambda x, y: x < y, min), (
         sys.exit(f'{name} outer edge is also part of the mirrored side; lower --tol')
     x = extreme(pos[a][0], pos[b][0])
     for v in (a, b): pos[v] = (x, pos[v][1])
+    outer[name] = (a, b)
+
+# 4b. same span for both outer edges (they meet in the panel): the shorter one is
+# stretched to cover both spans, so it only grows
+if args.match_outer:
+    ends = [sorted(outer[n], key=lambda v: pos[v][1]) for n in ('left', 'right')]
+    top = min(pos[t][1] for t, _ in ends); bottom = max(pos[b][1] for _, b in ends)
+    for t, b in ends:
+        pos[t] = (pos[t][0], top); pos[b] = (pos[b][0], bottom)
 
 print('\noutline vertices:')
 for v in sorted(pos):
