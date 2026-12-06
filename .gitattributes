@@ -1,0 +1,2 @@
+# Store and check out every text file with LF endings (KiCad saves CRLF).
+* text=auto eol=lf
