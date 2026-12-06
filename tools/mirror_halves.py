@@ -17,7 +17,8 @@ What it does, on a board holding both halves as two closed Edge.Cuts outlines:
      vertical, at its outermost x (it only moves outward), so the two are parallel.
      Both are then given the same span (top and bottom), the shorter one growing to
      match, so they line up when the halves are panelized (--no-match-outer to skip).
-  5. Footprints that come in mirrored pairs (M3 holes, the MCU): each right one
+  5. Footprints that come in mirrored pairs (M3 holes, the MCU, and every --pair
+     name, by default the battery connector): each right one
      within --tol of a mirrored left one is paired. The right one moves onto the
      mirror of the left one; if that would hit copper, the left one moves onto the
      mirror of the right one instead; if both would, the pair is reported and left
@@ -42,11 +43,13 @@ ap.add_argument('--tol', type=float, default=5.0, help='max distance (mm) to pai
 ap.add_argument('--switch', default='PG1350', help='switch footprint name used to find the mirror')
 ap.add_argument('--hole', default='M3', help='mounting hole footprint name')
 ap.add_argument('--mcu', default='nice_nano', help='substring of the MCU footprint name')
+ap.add_argument('--pair', action='append', default=None, help='substring of other footprint names to mirror in pairs, like the MCU (repeatable; default: Connector_JST)')
 ap.add_argument('--clear', type=float, default=0.2, help='copper clearance (mm) a moved MCU must keep')
 ap.add_argument('--no-match-outer', dest='match_outer', action='store_false', help='leave the two outer edges at their own lengths')
 ap.add_argument('--fanout', type=float, nargs='+', default=[0, 1, 2, 3, 5], help='fan-out reaches (mm) to try, smallest first: track ends this close to a moved MCU\'s pins move with it')
 ap.add_argument('--hole-clear', type=float, default=0.25, help='hole to copper clearance (mm)')
 args = ap.parse_args()
+args.pair = args.pair or ['Connector_JST']
 
 text = open(args.board, encoding='utf-8', newline='').read()
 root, fps, segs, vias, edges = load(args.board)
@@ -265,6 +268,8 @@ def pair_up(group, label):
 
 pair_up([f for f in fps if f.name == args.hole], 'mounting holes')
 pair_up(mcus, 'MCU')
+for sub in args.pair:
+    pair_up([f for f in fps if sub in f.name], sub)
 
 if not args.out:
     print('\ndry run: pass -o OUT to write'); sys.exit()
