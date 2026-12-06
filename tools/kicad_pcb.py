@@ -41,6 +41,7 @@ def load(path):
         fp = FP()
         fp.name = f[1]
         fp.layer = kid(f, 'layer')[1]
+        fp.uuid = kid(f, 'uuid')[1] if kid(f, 'uuid') else None
         at = kid(f, 'at'); fp.x, fp.y = fl(at[1]), fl(at[2]); fp.rot = fl(at[3]) if len(at) > 3 else 0.0
         fp.props = {p[1]: p[2] for p in kids(f, 'property')}
         fp.ref = fp.props.get('Reference', '?')
