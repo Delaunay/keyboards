@@ -1,3 +1,4 @@
 *.zip
 pcbway_production/
 __pycache__/
+split/v3/pcbs/.history/
